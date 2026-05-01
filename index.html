@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5, viewport-fit=cover" />
+    <title>China Pro Supply - Sourcing et Import/Export</title>
+    
+    <!-- Scripts & Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              brand: ['Space Grotesk', 'sans-serif'],
+            },
+            animation: {
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+          },
+        },
+      }
+    </script>
+
+    <style>
+      :root {
+        --accent: #e0f83e;
+        --fluid-space: clamp(2.5rem, 8vw, 7.5rem);
+      }
+      
+      body {
+        font-family: 'Inter', sans-serif;
+        font-weight: 400; /* Inter Regular pour les détails */
+        background-color: #020204;
+        color: #ffffff;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+        perspective: 1000px;
+      }
+
+      .py-fluid { padding-top: var(--fluid-space); padding-bottom: var(--fluid-space); }
+
+      h1, h2, h3, h4, h5, h6, .brand-font, button, .cta-button, .nav-link {
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 600; /* Poids gras pour les titres */
+        text-wrap: balance;
+        letter-spacing: -0.03em;
+        text-transform: uppercase;
+      }
+
+      /* Optimisation hardware pour fluidité maximale */
+      .smooth-gpu {
+        transform: translate3d(0, 0, 0);
+        backface-visibility: hidden;
+        will-change: transform, opacity;
+      }
+
+      .fluid-h1 {
+        font-size: clamp(2.2rem, 7vw + 0.2rem, 5rem);
+        line-height: 1.05;
+        letter-spacing: -0.04em;
+      }
+      .fluid-h2 {
+        font-size: clamp(1.6rem, 4vw + 0.8rem, 3rem);
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+      }
+      
+      .text-gradient {
+        background: linear-gradient(135deg, #bc85ff 0%, #e0f83e 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      
+      .glass-card {
+        background: rgba(255, 255, 255, 0.02);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+
+      .glass-card:hover {
+        background: rgba(255, 255, 255, 0.04);
+        border-color: rgba(224, 248, 62, 0.3);
+        transform: translateY(-5px);
+      }
+      
+      .bg-mesh {
+        background: radial-gradient(at 0% 0%, hsla(263,93%,12%,0.4) 0, transparent 50%), 
+                    radial-gradient(at 100% 0%, hsla(68,91%,8%,0.3) 0, transparent 50%),
+                    #020204;
+        background-attachment: fixed;
+      }
+
+      ::-webkit-scrollbar { width: 5px; }
+      ::-webkit-scrollbar-track { background: #000; }
+      ::-webkit-scrollbar-thumb { background: #e0f83e33; border-radius: 10px; }
+      ::-webkit-scrollbar-thumb:hover { background: #e0f83e66; }
+
+      @media (max-width: 640px) {
+        :root { --fluid-space: 3rem; }
+      }
+    </style>
+
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "three": "https://esm.sh/three@0.160.0",
+        "three/examples/jsm/controls/OrbitControls": "https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls",
+        "three/": "https://esm.sh/three@0.160.0/"
+      }
+    }
+    </script>
+</head>
+<body class="bg-mesh">
+    <div id="root"></div>
+</body>
+</html>
